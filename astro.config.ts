@@ -68,6 +68,18 @@ export default defineConfig({
   },
   fonts: [
     {
+      name: "minecraft",
+      provider: fontProviders.local(),
+      cssVariable: "--font-minecraft",
+      options: {
+      variants: [{
+          src: ['./src/assets/site-assets/minecraft.woff2'],
+          weight: 'normal',
+          style: 'normal'
+        }]
+      }
+    },
+    /**{
       name: "Google Sans Code",
       cssVariable: "--font-google-sans-code",
       provider: fontProviders.google(),
@@ -75,7 +87,7 @@ export default defineConfig({
       weights: [300, 400, 500, 600, 700],
       styles: ["normal", "italic"],
       formats: ["woff", "ttf"],
-    },
+    }, **/
   ],
   env: {
     schema: {

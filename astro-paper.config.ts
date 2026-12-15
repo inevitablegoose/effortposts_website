@@ -2,14 +2,14 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://astro-paper.pages.dev/",
-    title: "AstroPaper",
-    description: "A minimal, responsive and SEO-friendly Astro blog theme.",
-    author: "Sat Naing",
-    profile: "https://satna.ing",
+    url: "https://effortposting.inevitablegoose.com/",
+    title: "effortposting",
+    description: "longform writing of inevitablegoose",
+    author: "Virgil",
+    profile: "https://inevitablegoose.com",
     ogImage: "default-og.jpg",
     lang: "en",
-    timezone: "Asia/Bangkok",
+    timezone: "America/Denver",
     dir: "ltr",
   },
   posts: {
@@ -17,13 +17,12 @@ export default defineAstroPaperConfig({
     perIndex: 4,
   },
   features: {
-    lightAndDarkMode: true,
+    lightAndDarkMode: false,
     dynamicOgImage: true,
     showArchives: true,
     showBackButton: true,
     editPost: {
-      enabled: true,
-      url: "https://github.com/satnaing/astro-paper/edit/main/",
+      enabled: false
     },
     search: "pagefind",
     toc: true,
