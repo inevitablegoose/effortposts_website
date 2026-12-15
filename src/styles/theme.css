@@ -24,11 +24,11 @@
 
 /* Dark theme values */
 [data-theme="dark"] {
-  --background: #212737;
-  --foreground: #eaedf3;
-  --accent: #ff6b01;
-  --accent-foreground: #ffffff;
-  --muted: #343f60;
-  --muted-foreground: #afb9ca;
-  --border: #ab4b08;
+  --background: #e3fcff;
+  --foreground: #584a8e;
+  --accent: #224c60;
+  --accent-foreground: #bfdbde;
+  --muted: #bfdbde;
+  --muted-foreground: #584a8e;
+  --border: #224c60;
 }
