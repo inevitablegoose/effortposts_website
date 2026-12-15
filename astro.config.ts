@@ -74,7 +74,12 @@ export default defineConfig({
       options: {
       variants: [{
           src: ['./src/assets/site-assets/minecraft.woff2'],
-          weight: 'normal',
+          weight: 400,
+          style: 'normal'
+        },
+        {
+          src: ['./src/assets/site-assets/minecraft.woff2'],
+          weight: 700,
           style: 'normal'
         }]
       }
