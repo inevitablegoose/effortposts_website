@@ -52,7 +52,7 @@ export default defineConfig({
       ],
     }),
     shikiConfig: {
-      themes: { light: "min-light", dark: "night-owl" },
+      themes: { light: "min-light" },
       defaultColor: false,
       wrap: false,
       transformers: [
@@ -84,7 +84,7 @@ export default defineConfig({
         }]
       }
     },
-    /**{
+    {
       name: "Google Sans Code",
       cssVariable: "--font-google-sans-code",
       provider: fontProviders.google(),
@@ -92,7 +92,7 @@ export default defineConfig({
       weights: [300, 400, 500, 600, 700],
       styles: ["normal", "italic"],
       formats: ["woff", "ttf"],
-    }, **/
+    },
   ],
   env: {
     schema: {

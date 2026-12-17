@@ -17,7 +17,6 @@ export default defineAstroPaperConfig({
     perIndex: 4,
   },
   features: {
-    lightAndDarkMode: false,
     dynamicOgImage: true,
     showArchives: true,
     showBackButton: true,

@@ -59,7 +59,6 @@ export interface UIStrings {
     skipTableOfContents?: string;
     openMenu: string;
     closeMenu: string;
-    toggleTheme: string;
     searchPlaceholder: string;
     noResults: string;
     goToPreviousPage: string;
